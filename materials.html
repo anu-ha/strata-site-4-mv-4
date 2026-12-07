@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="theme-color" content="#ffdfc3">
+    <title>Материалы и модели — Страта</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="js/motion.js" defer></script>
+    <script src="js/forms.js" defer></script>
+    <script src="js/attachments.js" defer></script>
+    <script src="js/dialogs.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/accordion.js" defer></script>
+  </head>
+  <body data-page="materials">
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="Страта — главная" data-page>страта</a>
+        <div class="header-actions">
+          <nav class="site-nav" aria-label="Основная навигация">
+            <a href="index.html" data-page>Главная</a>
+            <a href="services.html" data-page>Услуги</a>
+            <a href="materials.html" data-page aria-current="page">Материалы</a>
+            <a href="about.html" data-page>О компании</a>
+            <a href="contacts.html" data-page>Контакты</a>
+          </nav>
+          <button type="button" class="btn btn-outline" data-open-modal="order-modal">
+            Сделать заказ<span class="arrow-stack" aria-hidden="true">
+              <img src="assets/figma/order-button-states-img.svg" width="20" height="20" alt="" decoding="async">
+              <img
+                src="assets/figma/order-button-states-img1.svg"
+                width="20"
+                height="20"
+                alt=""
+                class="arrow-hover"
+                decoding="async"
+              >
+            </span>
+          </button>
+        </div>
+      </div>
+      <img src="assets/figma/main-img5.svg" width="1920" height="1" alt="" class="header-rule" decoding="async">
+    </header>
+    <main id="main" class="site-main page-main materials-main" tabindex="-1">
+      <section class="page-intro container">
+        <p class="eyebrow">Материалы и модели</p>
+        <h1 class="page-title">
+          <span>Пластик</span><span>под <span class="accent">нагрузкой</span></span>
+        </h1>
+        <p class="body-copy">
+          У каждого материала свой характер. Поможем выбрать тот, который<br>
+          подходит вашей детали, а не только красиво выглядит
+        </p>
+      </section>
+      <section class="materials-section container">
+        <p class="eyebrow">Найти свой</p>
+        <h2>Материалы</h2>
+        <div class="material-grid">
+          <article class="material-card">
+            <p class="material-kind">ДЕКОР И МАКЕТЫ</p>
+            <h3>PLA</h3>
+            <p class="material-description">
+              Универсальный пластик для макетов, предметов интерьера,
+              органайзеров<br>
+              и моделей, где важны форма и детализация
+            </p>
+            <div class="material-meter" aria-hidden="true">
+              <span style="width: 100%"></span>
+            </div>
+            <p class="material-meta">
+              <span>Простота печати</span>
+              <strong>01</strong>
+            </p>
+          </article>
+          <article class="material-card">
+            <p class="material-kind">НА КАЖДЫЙ ДЕНЬ</p>
+            <h3>PETG</h3>
+            <p class="material-description">
+              Более гибкий и стойкий к ударам выбор<br>
+              для корпусов, креплений и деталей<br>
+              с умеренной механической нагрузкой
+            </p>
+            <div class="material-meter" aria-hidden="true">
+              <span style="width: 76.86%"></span>
+            </div>
+            <p class="material-meta">
+              <span>Баланс прочности</span>
+              <strong>02</strong>
+            </p>
+          </article>
+          <article class="material-card">
+            <p class="material-kind">СПЕЦИАЛЬНЫЕ ЗАДАЧИ</p>
+            <h3>ABS · TPU</h3>
+            <p class="material-description">
+              ABS — для прочных технических изделий. TPU — для гибких
+              элементов.<br>
+              Подбор зависит от геометрии<br>
+              и условий эксплуатации
+            </p>
+            <div class="material-meter" aria-hidden="true">
+              <span style="width: 48.31%"></span>
+            </div>
+            <p class="material-meta">
+              <span>Специальные свойства</span>
+              <strong>03</strong>
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="model-guide container">
+        <div>
+          <p class="eyebrow">Перед отправкой</p>
+          <h2 class="section-title">
+            Хорошая модель -<span class="accent title-line">хороший результат</span>
+          </h2>
+          <p class="body-copy">
+            Несколько ориентиров, которые помогут подготовить файл к<br>
+            расчёту. Финальные параметры зависят от конкретной детали
+          </p>
+        </div>
+        <div class="accordion" data-accordion>
+          <div class="accordion-item">
+            <h3>
+              <button
+                class="accordion-trigger"
+                type="button"
+                id="faq-trigger-0"
+                aria-expanded="true"
+                aria-controls="faq-panel-0"
+              >
+                <span class="accordion-number">01</span>
+                <span class="accordion-label">Форматы файлов</span>
+                <span class="plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              class="accordion-panel is-open"
+              id="faq-panel-0"
+              role="region"
+              aria-labelledby="faq-trigger-0"
+            >
+              <div class="accordion-inner">
+                <p>
+                  Принимаем 3D-модели в форматах STL и OBJ. Несколько файлов
+                  можно собрать в ZIP-архив. Если файл другого формата —
+                  напишите об этом в комментарии.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3>
+              <button
+                class="accordion-trigger"
+                type="button"
+                id="faq-trigger-1"
+                aria-expanded="false"
+                aria-controls="faq-panel-1"
+              >
+                <span class="accordion-number">02</span>
+                <span class="accordion-label">Толщина стенок</span>
+                <span class="plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              class="accordion-panel"
+              id="faq-panel-1"
+              role="region"
+              aria-labelledby="faq-trigger-1"
+              inert
+            >
+              <div class="accordion-inner">
+                <p>
+                  Делайте стенки не тоньше 1,2 мм, а для деталей под нагрузкой —
+                  от 2 мм. Слишком тонкие элементы могут не пропечататься или
+                  сломаться.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3>
+              <button
+                class="accordion-trigger"
+                type="button"
+                id="faq-trigger-2"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span class="accordion-number">03</span>
+                <span class="accordion-label">Габариты и ориентация</span>
+                <span class="plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              class="accordion-panel"
+              id="faq-panel-2"
+              role="region"
+              aria-labelledby="faq-trigger-2"
+              inert
+            >
+              <div class="accordion-inner">
+                <p>
+                  Проверьте, что модель сохранена в миллиметрах. Крупную деталь
+                  можно напечатать частями и собрать, а положение на столе
+                  подберём под прочность.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3>
+              <button
+                class="accordion-trigger"
+                type="button"
+                id="faq-trigger-3"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span class="accordion-number">04</span>
+                <span class="accordion-label">Нависающие элементы</span>
+                <span class="plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              class="accordion-panel"
+              id="faq-panel-3"
+              role="region"
+              aria-labelledby="faq-trigger-3"
+              inert
+            >
+              <div class="accordion-inner">
+                <p>
+                  Участки с наклоном больше 45° печатаются с поддержками, после
+                  них могут остаться следы. Если важна лицевая сторона —
+                  отметьте её в комментарии.
+                </p>
+              </div>
+            </div>
+          </div>
+          <p class="accordion-note">
+            Точные рекомендации дадим после просмотра вашей модели.
+          </p>
+        </div>
+      </section>
+      <section class="help-banner container">
+        <div>
+          <p class="eyebrow">Не уверены с выбором?</p>
+          <h2>Вместе разберёмся.</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-open-modal="order-modal">
+          Спросить про материал<span class="arrow-stack" aria-hidden="true">
+            <img src="assets/figma/button-states-img.svg" width="20" height="20" alt="" decoding="async">
+            <img
+              src="assets/figma/button-states-img1.svg"
+              width="20"
+              height="20"
+              alt=""
+              class="arrow-hover"
+              decoding="async"
+            >
+          </span>
+        </button>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="index.html" data-page class="logo footer-logo" aria-label="Страта — главная">страта</a>
+          <p class="footer-tagline">Идеи обретают физическую форму</p>
+          <button type="button" class="btn btn-footer" data-open-modal="order-modal">
+            Сделать заказ<span class="arrow-stack" aria-hidden="true">
+              <img src="assets/figma/main-img8.svg" width="20" height="20" alt="" decoding="async">
+              <img
+                src="assets/figma/button-states-img.svg"
+                width="20"
+                height="20"
+                alt=""
+                class="arrow-hover"
+                decoding="async"
+              >
+            </span>
+          </button>
+        </div>
+        <div class="footer-middle">
+          <img
+            src="assets/figma/main-img7.svg"
+            width="1360"
+            height="55"
+            alt=""
+            class="footer-lines"
+            loading="lazy"
+            decoding="async"
+          >
+          <nav class="footer-nav" aria-label="Навигация в подвале">
+            <a href="index.html" data-page>Главная</a>
+            <a href="services.html" data-page>Услуги</a>
+            <a href="materials.html" data-page aria-current="page">Материалы</a>
+            <a href="about.html" data-page>О компании</a>
+            <a href="contacts.html" data-page>Контакты</a>
+          </nav>
+          <p>© 2026 Страта · 3D-печать</p>
+          <button class="footer-contact legal-link" type="button" data-open-modal="order-modal">
+            Контакты — в форме заказа
+          </button>
+        </div>
+        <div class="footer-legal">
+          <button class="legal-link" type="button" data-open-modal="privacy-modal">
+            Политика конфиденциальности
+          </button>
+          <button class="legal-link" type="button" data-open-modal="terms-modal">
+            Пользовательское соглашение
+          </button>
+        </div>
+      </div>
+    </footer>
+    <dialog class="site-modal order-modal" id="order-modal" aria-labelledby="order-title">
+      <form class="contact-form" data-contact-form novalidate aria-labelledby="order-title">
+        <p class="eyebrow">Есть вопрос?</p>
+        <h2 id="order-title" class="form-title">Напишите нам.</h2>
+        <div class="form-fields">
+          <div class="field">
+            <label for="order-name">Ваше имя</label>
+            <input
+              id="order-name"
+              name="name"
+              type="text"
+              placeholder="Как к вам обращаться"
+              required
+              maxlength="100"
+              autocomplete="name"
+              aria-describedby="order-name-error"
+            >
+            <span class="field-error" id="order-name-error" hidden></span>
+          </div>
+          <div class="field">
+            <label for="order-email">Email для ответа</label>
+            <input
+              id="order-email"
+              name="email"
+              type="email"
+              placeholder="Ваша почта"
+              required
+              maxlength="254"
+              autocomplete="email"
+              aria-describedby="order-email-error"
+            >
+            <span class="field-error" id="order-email-error" hidden></span>
+          </div>
+          <div class="field">
+            <label for="order-message">Сообщение</label>
+            <textarea
+              id="order-message"
+              name="message"
+              placeholder="Расскажите немного о задаче"
+              required
+              maxlength="5000"
+              aria-describedby="order-message-error"
+            ></textarea>
+            <span class="field-error" id="order-message-error" hidden></span>
+          </div>
+        </div>
+        <div class="attachment">
+          <input type="file" id="order-file" name="model" accept=".stl,.obj,.zip" hidden><button type="button" class="attachment-button text-link" data-file-input="order-file">
+            Прикрепить STL, OBJ или ZIP
+            <span aria-hidden="true">＋</span>
+          </button>
+          <span class="attachment-name" aria-live="polite"></span>
+          <span class="field-error" hidden></span>
+        </div>
+        <button class="btn btn-primary form-submit" type="submit">
+          Отправить<span class="arrow-stack" aria-hidden="true">
+            <img src="assets/figma/form-states-img.svg" width="20" height="20" alt="" decoding="async">
+            <img
+              src="assets/figma/button-states-img1.svg"
+              width="20"
+              height="20"
+              alt=""
+              class="arrow-hover"
+              decoding="async"
+            >
+          </span>
+        </button>
+        <div class="form-success" hidden role="status" aria-live="polite">
+          <img
+            src="assets/figma/form-states-img1.svg"
+            width="72"
+            height="72"
+            alt=""
+            class="success-icon"
+            decoding="async"
+          >
+          <div class="success-message">
+            <h3 tabindex="-1">Сообщение отправлено!</h3>
+            <p>
+              Спасибо! Мы ответим на указанную почту в течение рабочего дня.
+            </p>
+          </div>
+        </div>
+        <button class="btn btn-primary form-submit form-reset" type="button" hidden>
+          Отправить ещё раз<span class="arrow-stack" aria-hidden="true">
+            <img src="assets/figma/form-states-img.svg" width="20" height="20" alt="" decoding="async">
+            <img
+              src="assets/figma/button-states-img1.svg"
+              width="20"
+              height="20"
+              alt=""
+              class="arrow-hover"
+              decoding="async"
+            >
+          </span>
+        </button>
+      </form>
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрыть окно заказа">
+        <img src="assets/figma/order-modal-img1.svg" width="44" height="44" alt="" decoding="async">
+      </button>
+    </dialog>
+    <dialog class="site-modal legal-modal" id="privacy-modal" aria-labelledby="privacy-modal-title">
+      <div class="legal-close-row">
+        <button class="modal-close" type="button" data-close-modal aria-label="Закрыть">
+          <img src="assets/figma/privacy-modal-img.svg" width="44" height="44" alt="" decoding="async">
+        </button>
+      </div>
+      <h2 id="privacy-modal-title">Политика конфиденциальности</h2>
+      <p class="legal-date">
+        Редакция от 1 октября 2026 г. · демонстрационный текст для макета
+      </p>
+      <div class="legal-body" tabindex="0">
+        <section>
+          <h3>1. Какие данные мы собираем</h3>
+          <p>
+            Имя, адрес электронной почты, текст сообщения и файлы 3D-моделей,
+            которые вы отправляете через форму на сайте.
+          </p>
+        </section>
+        <section>
+          <h3>2. Зачем они нужны</h3>
+          <p>
+            Чтобы ответить на ваш вопрос, рассчитать стоимость печати,
+            согласовать параметры заказа и сообщить о его готовности.
+          </p>
+        </section>
+        <section>
+          <h3>3. Как мы их храним</h3>
+          <p>
+            Данные хранятся на защищённых серверах и доступны только сотрудникам
+            студии, которые работают с вашим заказом.
+          </p>
+        </section>
+        <section>
+          <h3>4. Передача третьим лицам</h3>
+          <p>
+            Мы не продаём и не передаём ваши данные другим компаниям. Исключение
+            — службы доставки, если вы выбрали доставку, и случаи,
+            предусмотренные законом.
+          </p>
+        </section>
+        <section>
+          <h3>5. Файлы моделей</h3>
+          <p>
+            Присланные модели используются только для вашего заказа. Мы не
+            публикуем их и не печатаем для других клиентов без вашего согласия.
+          </p>
+        </section>
+        <section>
+          <h3>6. Ваши права</h3>
+          <p>
+            Вы можете запросить, исправить или удалить свои данные — напишите
+            нам через форму на странице «Контакты».
+          </p>
+        </section>
+        <section>
+          <h3>7. Cookie</h3>
+          <p>
+            Сайт использует cookie, чтобы запоминать ваши настройки и понимать,
+            какие страницы полезны. Их можно отключить в браузере.
+          </p>
+        </section>
+      </div>
+      <button type="button" class="btn btn-primary" data-close-modal>
+        Понятно<span class="arrow-stack" aria-hidden="true">
+          <img src="assets/figma/privacy-modal-img1.svg" width="20" height="20" alt="" decoding="async">
+          <img
+            src="assets/figma/button-states-img1.svg"
+            width="20"
+            height="20"
+            alt=""
+            class="arrow-hover"
+            decoding="async"
+          >
+        </span>
+      </button>
+    </dialog>
+    <dialog class="site-modal legal-modal" id="terms-modal" aria-labelledby="terms-modal-title">
+      <div class="legal-close-row">
+        <button class="modal-close" type="button" data-close-modal aria-label="Закрыть">
+          <img src="assets/figma/terms-modal-img.svg" width="44" height="44" alt="" decoding="async">
+        </button>
+      </div>
+      <h2 id="terms-modal-title">Пользовательское соглашение</h2>
+      <p class="legal-date">
+        Редакция от 1 октября 2026 г. · демонстрационный текст для макета
+      </p>
+      <div class="legal-body" tabindex="0">
+        <section>
+          <h3>1. Общие положения</h3>
+          <p>
+            Используя сайт студии «Страта», вы соглашаетесь с этими условиями.
+            Если вы не согласны, пожалуйста, не используйте сайт.
+          </p>
+        </section>
+        <section>
+          <h3>2. Заказ печати</h3>
+          <p>
+            Заказ считается принятым после того, как мы проверили модель и вы
+            подтвердили расчёт: материал, цвет, сроки и стоимость.
+          </p>
+        </section>
+        <section>
+          <h3>3. Модели и права на них</h3>
+          <p>
+            Вы гарантируете, что имеете право использовать присланные модели.
+            Ответственность за содержание файлов несёт заказчик.
+          </p>
+        </section>
+        <section>
+          <h3>4. Сроки и качество</h3>
+          <p>
+            Сроки указываются при согласовании. Мы проверяем каждую деталь перед
+            выдачей; особенности FDM-печати, например видимые слои, не считаются
+            браком.
+          </p>
+        </section>
+        <section>
+          <h3>5. Оплата и отмена</h3>
+          <p>
+            Отменить заказ можно до запуска печати. После запуска оплачивается
+            фактически выполненная работа и израсходованный материал.
+          </p>
+        </section>
+        <section>
+          <h3>6. Ограничение ответственности</h3>
+          <p>
+            Студия не отвечает за ошибки в геометрии модели, если они не были
+            оговорены при согласовании заказа.
+          </p>
+        </section>
+        <section>
+          <h3>7. Изменения условий</h3>
+          <p>
+            Мы можем обновлять эти условия. Актуальная версия всегда доступна по
+            ссылке в подвале сайта.
+          </p>
+        </section>
+      </div>
+      <button type="button" class="btn btn-primary" data-close-modal>
+        Понятно<span class="arrow-stack" aria-hidden="true">
+          <img src="assets/figma/terms-modal-img1.svg" width="20" height="20" alt="" decoding="async">
+          <img
+            src="assets/figma/button-states-img1.svg"
+            width="20"
+            height="20"
+            alt=""
+            class="arrow-hover"
+            decoding="async"
+          >
+        </span>
+      </button>
+    </dialog>
+    <noscript>
+      <p class="noscript-note">
+        Навигация по страницам доступна. Для формы и раскрывающихся блоков
+        включите JavaScript.
+      </p>
+    </noscript>
+  </body>
+</html>
